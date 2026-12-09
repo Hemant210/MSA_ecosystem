@@ -1,0 +1,9 @@
+com\mycompany\stockapplication\service\HealthCheckService.class
+entity\Category.class
+com\mycompany\stockapplication\config\CrossOriginResourceSharingFilter.class
+entity\Stocks.class
+com\mycompany\stockapplication\service\ExampleService.class
+Models\DataBean.class
+com\mycompany\stockapplication\config\BootStrap.class
+com\mycompany\stockapplication\config\Producers.class
+com\mycompany\stockapplication\service\package-info.class

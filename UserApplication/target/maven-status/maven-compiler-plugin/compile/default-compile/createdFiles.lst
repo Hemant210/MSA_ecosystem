@@ -1,0 +1,10 @@
+com\mycompany\userapplication\config\CrossOriginResourceSharingFilter.class
+com\mycompany\userapplication\service\package-info.class
+entity\Category.class
+Clients\StockClient.class
+com\mycompany\userapplication\config\Producers.class
+entity\Stocks.class
+com\mycompany\userapplication\service\ExampleService.class
+com\mycompany\userapplication\service\HealthCheckService.class
+Servlets\MyServlets.class
+com\mycompany\userapplication\config\BootStrap.class
